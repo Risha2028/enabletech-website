@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects — EnableTech</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+  body { margin: 0; background: #FBF6ED; font-family: 'Work Sans', sans-serif; -webkit-font-smoothing: antialiased; }
+  a { color: #2F5FE0; text-decoration: none; }
+  a:hover { color: #1E2A44; }
+  a:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 2px #FFFFFF, 0 0 0 5px #1E2A44;
+  }
+  ::selection { background: #2F5FE0; color: #FBF6ED; }
+  .skip-link {
+    position: absolute;
+    left: 16px;
+    top: -60px;
+    background: #1E2A44;
+    color: #FBF6ED;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: 600;
+    z-index: 100;
+  }
+  .skip-link:focus-visible {
+    top: 16px;
+  }
+  #projects-grid {
+    scrollbar-width: thin;
+    overscroll-behavior-x: contain;
+  }
+  #projects-grid:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 2px #FFFFFF, 0 0 0 5px #1E2A44;
+  }
+  .scroll-nav-btn {
+    width: 44px;
+    height: 44px;
+    border-radius: 999px;
+    border: 1.5px solid rgba(30,42,68,0.25);
+    background: #FBF6ED;
+    color: #1E2A44;
+    font-size: 20px;
+    line-height: 1;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 auto;
+  }
+  .scroll-nav-btn:hover {
+    background: #F3E9D8;
+  }
+  .scroll-nav-btn:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 2px #FFFFFF, 0 0 0 5px #1E2A44;
+  }
+</style>
+</head>
+<body>
+
+<a href="#main-content" class="skip-link">Skip to main content</a>
+
+<div style="background:#FBF6ED; color:#1E2A44; min-height:100vh;">
+
+  <!-- NAV -->
+  <nav style="position:sticky; top:0; z-index:50; display:flex; align-items:center; justify-content:space-between; padding:28px 64px; background:rgba(251,246,237,0.88); backdrop-filter:blur(10px); border-bottom:1px solid rgba(30,42,68,0.08);">
+    <a href="index.html" style="font-family:'Newsreader',serif; font-size:22px; font-weight:600; color:#1E2A44; letter-spacing:0.01em;">EnableTech</a>
+    <ul style="display:flex; align-items:center; gap:40px; font-size:16px; font-weight:500; color:#4E5B75; list-style:none; margin:0; padding:0;">
+      <li><a href="index.html" style="color:#4E5B75;">Home</a></li>
+      <li><a href="about.html" style="color:#4E5B75;">About</a></li>
+      <li><a href="projects.html" style="color:#1E2A44; font-weight:600;" aria-current="page">Projects</a></li>
+      <li><a href="join-us.html" style="padding:11px 26px; background:#2F5FE0; color:#FBF6ED; border-radius:999px; font-weight:600; white-space:nowrap;">Join Us</a></li>
+    </ul>
+  </nav>
+
+  <main id="main-content">
+
+  <section style="max-width:920px; margin:0 auto; padding:80px 64px 20px;">
+    <h1 style="font-family:'Work Sans',sans-serif; font-size:15px; font-weight:600; letter-spacing:0.12em; text-transform:uppercase; color:#2F5FE0; margin:0;">Projects</h1>
+    <p style="font-family:'Newsreader',serif; font-size:30px; line-height:1.6; color:#1E2A44; font-weight:400; margin:24px 0 0;">Every EnableTech project starts with a partner and a real need. Below are some of the assistive technologies our members are currently designing, prototyping, and building. Students can join any of these teams — or propose a new project of their own.</p>
+  </section>
+
+  <section style="max-width:1400px; margin:0 auto; padding:64px 64px 120px;">
+    <div style="display:flex; align-items:center; justify-content:space-between; gap:24px; margin:0 0 32px;">
+      <h2 id="current-projects-heading" style="font-family:'Newsreader',serif; font-weight:500; font-size:36px; color:#1E2A44; margin:0; letter-spacing:-0.01em;">Our Current Projects</h2>
+      <div style="display:flex; gap:12px;">
+        <button type="button" id="projects-prev-btn" class="scroll-nav-btn" aria-label="Scroll to previous project">‹</button>
+        <button type="button" id="projects-next-btn" class="scroll-nav-btn" aria-label="Scroll to next project">›</button>
+      </div>
+    </div>
+    <div id="projects-grid" tabindex="0" role="region" aria-labelledby="current-projects-heading" style="display:flex; gap:40px; overflow-x:auto; scroll-snap-type:x mandatory; padding-bottom:12px;">
+      <div class="scroll-reveal" style="background:#FFFFFF; border-radius:32px; overflow:hidden; display:flex; flex-direction:column; flex:0 0 380px; scroll-snap-align:start;">
+        <div style="width:100%; aspect-ratio:4/3; overflow:hidden;">
+          <img src="assets/gait-walker.jpg" alt="The Gait Walker project team presenting their poster with their project partner" style="width:100%; height:100%; object-fit:cover; object-position:center 30%; display:block;">
+        </div>
+        <div style="padding:40px 36px; display:flex; flex-direction:column; gap:16px; flex:1;">
+          <h3 style="font-family:'Newsreader',serif; font-weight:600; font-size:28px; color:#1E2A44; margin:0;">Gait Walker</h3>
+          <p style="font-size:17px; line-height:1.7; color:#4E5B75; margin:0; flex:1;">A mobility aid designed to support safer, more stable walking for users with gait impairments. Developed in partnership with [partner], this project focuses on improving balance and confidence during everyday movement.</p>
+        </div>
+      </div>
+      <div class="scroll-reveal" style="background:#FFFFFF; border-radius:32px; overflow:hidden; display:flex; flex-direction:column; flex:0 0 380px; scroll-snap-align:start;">
+        <div style="width:100%; aspect-ratio:4/3; overflow:hidden;">
+          <img src="assets/grip-gadget.jpeg" alt="The Grip Gadget project team presenting their poster with their project partner" style="width:100%; height:100%; object-fit:cover; object-position:center 65%; display:block;">
+        </div>
+        <div style="padding:40px 36px; display:flex; flex-direction:column; gap:16px; flex:1;">
+          <h3 style="font-family:'Newsreader',serif; font-weight:600; font-size:28px; color:#1E2A44; margin:0;">Grip Gadget</h3>
+          <p style="font-size:17px; line-height:1.7; color:#4E5B75; margin:0; flex:1;">An assistive tool designed to make gripping, holding, and manipulating everyday objects easier for users with limited hand strength or dexterity.</p>
+        </div>
+      </div>
+      <div class="scroll-reveal" style="background:#FFFFFF; border-radius:32px; overflow:hidden; display:flex; flex-direction:column; flex:0 0 380px; scroll-snap-align:start;">
+        <div style="width:100%; aspect-ratio:4/3; background:linear-gradient(135deg, #D9CBAE 0%, #C9DCF5 100%); display:flex; align-items:center; justify-content:center;">
+          <span style="font-family:'Newsreader',serif; font-style:italic; font-size:15px; color:#1E2A44;">Photo — Flag Alert</span>
+        </div>
+        <div style="padding:40px 36px; display:flex; flex-direction:column; gap:16px; flex:1;">
+          <h3 style="font-family:'Newsreader',serif; font-weight:600; font-size:28px; color:#1E2A44; margin:0;">Flag Alert</h3>
+          <p style="font-size:17px; line-height:1.7; color:#4E5B75; margin:0; flex:1;">An assistive alert system designed to improve accessibility and communication for users who benefit from visual or physical signaling rather than sound-based alerts.</p>
+        </div>
+      </div>
+      <div class="scroll-reveal" style="background:#FFFFFF; border-radius:32px; overflow:hidden; display:flex; flex-direction:column; flex:0 0 380px; scroll-snap-align:start;">
+        <div style="width:100%; aspect-ratio:4/3; overflow:hidden;">
+          <img src="assets/toy-modification.jpg" alt="The Toy Modification project team presenting their poster with the wrist-worn controller" style="width:100%; height:100%; object-fit:cover; object-position:center 30%; display:block;">
+        </div>
+        <div style="padding:40px 36px; display:flex; flex-direction:column; gap:16px; flex:1;">
+          <h3 style="font-family:'Newsreader',serif; font-weight:600; font-size:28px; color:#1E2A44; margin:0;">Toy Modification</h3>
+          <p style="font-size:17px; line-height:1.7; color:#4E5B75; margin:0; flex:1;">A wrist-worn gyroscope controller that lets kids with limited finger dexterity drive a toy car with arm movement instead of a joystick.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer style="border-top:1px solid rgba(30,42,68,0.08); padding:64px 64px 56px;">
+    <div style="max-width:1400px; margin:0 auto; display:flex; flex-direction:column; gap:24px;">
+      <p style="font-size:16px; line-height:1.8; color:#4E5B75; max-width:720px; margin:0;">Accessibility isn't just what we build — it's how we build, including this website. We've built this site with semantic HTML, keyboard navigation, visible focus states, descriptive alt text, sufficient color contrast, and support for reduced-motion preferences. If you encounter any barriers using this site, please let us know at enabletechberkeley@gmail.com — we want to fix them.</p>
+      <p style="font-family:'Newsreader',serif; font-size:17px; color:#1E2A44; margin:0;">EnableTech · UC Berkeley</p>
+    </div>
+    <img src="assets/footer-banner.png" alt="Illustrated banner of the EnableTech wordmark set in a landscape, with figures using a cane, wheelchair, guide dog, and walkers" style="width:100vw; position:relative; left:50%; margin-left:-50vw; display:block; margin-top:56px;">
+  </footer>
+
+</div>
+
+<script type="module">
+  // Scroll-reveal powered by Motion (https://motion.dev), loaded via CDN — no
+  // build step, no npm install. If the CDN is unreachable, this import throws
+  // and the rest of this module never runs, so cards simply stay at their
+  // normal fully-visible state (safe fallback, never a blank/broken page).
+  import { animate } from "https://cdn.jsdelivr.net/npm/motion@11.11.13/+esm";
+
+  var prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  if (!prefersReduced && 'IntersectionObserver' in window) {
+    var revealGroups = [
+      Array.prototype.slice.call(document.querySelectorAll('#why-different-grid > .scroll-reveal')),
+      Array.prototype.slice.call(document.querySelectorAll('#projects-grid > .scroll-reveal'))
+    ];
+    var revealed = new WeakSet();
+
+    function reveal(element, index) {
+      if (revealed.has(element)) return;
+      revealed.add(element);
+      animate(
+        element,
+        { opacity: [0, 1], y: [16, 0] },
+        { duration: 0.45, ease: 'easeOut', delay: index * 0.09 }
+      );
+    }
+
+    // Independent, dependency-free fallback: a plain CSS transition, not
+    // Motion's animate(). If Motion silently fails to apply its tween for any
+    // reason, this guarantees the card still becomes visible.
+    function forceRevealWithCss(element) {
+      if (revealed.has(element)) return;
+      revealed.add(element);
+      element.style.transition = 'opacity 450ms ease-out, transform 450ms ease-out';
+      element.style.opacity = '1';
+      element.style.transform = 'translateY(0)';
+    }
+
+    revealGroups.forEach(function (group) {
+      group.forEach(function (el) {
+        el.style.opacity = 0;
+        el.style.transform = 'translateY(16px)';
+      });
+
+      // Native IntersectionObserver drives the trigger (well-understood,
+      // standards-based); Motion's animate() drives the actual tween.
+      var observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            reveal(entry.target, group.indexOf(entry.target));
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.15 });
+      group.forEach(function (el) { observer.observe(el); });
+
+      // Safety net: if Motion/the observer never completes the reveal for any
+      // reason, force every card visible via plain CSS after 2s so content can
+      // never get stuck permanently hidden.
+      setTimeout(function () {
+        group.forEach(function (el) { forceRevealWithCss(el); });
+      }, 2000);
+    });
+  }
+</script>
+
+<script>
+// Horizontal scroll-cards navigation: always active (this is navigation, not
+// decoration), but scrolls instantly rather than smoothly when the user prefers
+// reduced motion.
+(function () {
+  var container = document.getElementById('projects-grid');
+  if (!container) return;
+
+  var prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var scrollBehavior = prefersReduced ? 'auto' : 'smooth';
+
+  function step() {
+    var firstCard = container.querySelector('.scroll-reveal');
+    var gap = parseFloat(getComputedStyle(container).columnGap || getComputedStyle(container).gap || 40);
+    return firstCard ? firstCard.getBoundingClientRect().width + gap : 400;
+  }
+
+  container.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowRight') {
+      e.preventDefault();
+      container.scrollBy({ left: step(), behavior: scrollBehavior });
+    } else if (e.key === 'ArrowLeft') {
+      e.preventDefault();
+      container.scrollBy({ left: -step(), behavior: scrollBehavior });
+    } else if (e.key === 'Home') {
+      e.preventDefault();
+      container.scrollTo({ left: 0, behavior: scrollBehavior });
+    } else if (e.key === 'End') {
+      e.preventDefault();
+      container.scrollTo({ left: container.scrollWidth, behavior: scrollBehavior });
+    }
+  });
+
+  var prevBtn = document.getElementById('projects-prev-btn');
+  var nextBtn = document.getElementById('projects-next-btn');
+  if (prevBtn) {
+    prevBtn.addEventListener('click', function () {
+      container.scrollBy({ left: -step(), behavior: scrollBehavior });
+    });
+  }
+  if (nextBtn) {
+    nextBtn.addEventListener('click', function () {
+      container.scrollBy({ left: step(), behavior: scrollBehavior });
+    });
+  }
+})();
+</script>
+
+</body>
+</html>
