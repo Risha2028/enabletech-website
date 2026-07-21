@@ -21,7 +21,12 @@
   body { margin: 0; background: #FBF6ED; font-family: 'Work Sans', sans-serif; -webkit-font-smoothing: antialiased; }
   a { color: #2F5FE0; text-decoration: none; }
   a:hover { color: #1E2A44; }
-  a:focus-visible {
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  textarea:focus-visible,
+  select:focus-visible,
+  [tabindex]:focus-visible {
     outline: none;
     box-shadow: 0 0 0 2px #FFFFFF, 0 0 0 5px #1E2A44;
   }
@@ -49,7 +54,7 @@
 <div style="background:#FBF6ED; color:#1E2A44; min-height:100vh;">
 
   <!-- NAV -->
-  <nav style="position:sticky; top:0; z-index:50; display:flex; align-items:center; justify-content:space-between; padding:28px 64px; background:rgba(251,246,237,0.88); backdrop-filter:blur(10px); border-bottom:1px solid rgba(30,42,68,0.08);">
+  <nav style="position:sticky; top:0; z-index:50; display:flex; align-items:center; justify-content:space-between; padding:28px 96px; background:rgba(251,246,237,0.88); backdrop-filter:blur(10px); border-bottom:1px solid rgba(30,42,68,0.08);">
     <a href="index.html" style="font-family:'Newsreader',serif; font-size:22px; font-weight:600; color:#1E2A44; letter-spacing:0.01em;">EnableTech</a>
     <ul style="display:flex; align-items:center; gap:40px; font-size:16px; font-weight:500; color:#4E5B75; list-style:none; margin:0; padding:0;">
       <li><a href="index.html" style="color:#4E5B75;">Home</a></li>
@@ -61,51 +66,49 @@
 
   <main id="main-content">
 
-  <section style="max-width:1400px; margin:0 auto; padding:80px 64px 20px;">
+  <!-- HERO -->
+  <section style="max-width:1000px; margin:0 auto; padding:120px 96px 0;">
     <span style="font-family:'Work Sans',sans-serif; font-size:15px; font-weight:600; letter-spacing:0.12em; text-transform:uppercase; color:#2F5FE0;">About EnableTech</span>
+    <h1 style="font-family:'Newsreader',serif; font-weight:500; font-size:56px; color:#1E2A44; margin:24px 0 0; letter-spacing:-0.01em; line-height:1.15;">Built with our community, not just for it.</h1>
   </section>
 
-  <section style="max-width:1400px; margin:0 auto; padding:20px 64px 120px; display:grid; grid-template-columns:1fr 1fr; gap:80px; align-items:start;">
-    <div>
-      <h1 style="font-family:'Newsreader',serif; font-weight:500; font-size:46px; color:#1E2A44; margin:0 0 28px; letter-spacing:-0.01em;">Our Mission</h1>
-      <p style="font-size:19px; line-height:1.8; color:#4E5B75; margin:0 0 24px;">EnableTech is a student organization at UC Berkeley that designs, prototypes, and manufactures assistive technology alongside the people who use it. We partner directly with individuals in the Berkeley community to create solutions that address real accessibility challenges—not assumptions.</p>
-      <p style="font-size:19px; line-height:1.8; color:#4E5B75; margin:0;">Our members combine engineering with human-centered design to build technology that is practical, empowering, and shaped by the people it's meant to serve.</p>
-    </div>
-    <div style="width:100%; aspect-ratio:4/3; border-radius:36px; overflow:hidden; position:relative; background:#E7DCC6;">
-      <img src="assets/mission-photo.jpg" alt="An EnableTech member presenting the Flag Alert prototype to a project partner" style="width:100%; height:100%; object-fit:cover; object-position:70% 55%; display:block; transform:scale(1.3); transform-origin:70% 55%;">
-      <div style="position:absolute; inset:0; background:linear-gradient(180deg, rgba(231,220,198,0.12) 0%, rgba(231,220,198,0) 20%, rgba(231,220,198,0) 78%, rgba(30,42,68,0.12) 100%); pointer-events:none;"></div>
-    </div>
+  <!-- ILLUSTRATION BANNER -->
+  <img src="assets/banner_objects.png" alt="Illustrated banner of hands adjusting a wheelchair wheel, assembling a walker, and soldering a circuit board, surrounded by tools." style="width:100vw; position:relative; left:50%; margin-left:-50vw; display:block; margin-top:80px;">
+
+  <!-- MISSION STATEMENT -->
+  <section style="max-width:820px; margin:0 auto; padding:160px 96px 0; text-align:center;">
+    <span style="font-family:'Work Sans',sans-serif; font-size:15px; font-weight:600; letter-spacing:0.12em; text-transform:uppercase; color:#2F5FE0;">Our Mission</span>
+    <p style="font-family:'Newsreader',serif; font-weight:400; font-size:32px; line-height:1.5; color:#1E2A44; margin:24px 0 20px;">EnableTech designs, prototypes, and manufactures assistive technology alongside the people who use it — not just for them.</p>
+    <p style="font-size:17px; line-height:1.8; color:#4E5B75; margin:0;">We partner directly with individuals in the Berkeley community to create solutions that address real accessibility challenges, not assumptions. Our members combine engineering with human-centered design to build technology that is practical, empowering, and shaped by the people it's meant to serve.</p>
   </section>
 
-  <section style="width:100vw; position:relative; left:50%; margin-left:-50vw; background:#DBE0E2; padding:56px 64px; margin-top:-40px; margin-bottom:80px;">
+  <!-- TEAM PHOTO BAND -->
+  <section style="width:100vw; position:relative; left:50%; margin-left:-50vw; background:#F3E9D8; padding:160px 96px;">
     <div style="max-width:1400px; margin:0 auto;">
-      <div style="width:100%; aspect-ratio:16/8; border-radius:36px; overflow:hidden; position:relative; background:#E7DCC6;">
+      <div style="width:100%; aspect-ratio:21/9; border-radius:32px; overflow:hidden; position:relative; background:#E7DCC6;">
         <img src="assets/team-photo.jpg" alt="The EnableTech team at Demo Day, Spring 2026" style="width:100%; height:100%; object-fit:cover; object-position:center 62%; display:block;">
       </div>
-      <p style="font-family:'Newsreader',serif; font-style:italic; font-size:20px; color:#1E2A44; margin:28px 0 0; text-align:center;">The EnableTech team at Demo Day, Spring 2026</p>
+      <p style="font-family:'Newsreader',serif; font-style:italic; font-size:20px; color:#1E2A44; margin:28px 0 0; text-align:center;">The EnableTech team at Demo Day, Spring 2026.</p>
     </div>
   </section>
 
-  <section style="max-width:1400px; margin:0 auto; padding:0 64px 120px; display:grid; grid-template-columns:1fr 1fr; gap:80px; align-items:start;">
-    <div style="width:100%; aspect-ratio:4/3; border-radius:36px; background:linear-gradient(135deg, #E7DCC6 0%, #C9DCF5 100%); display:flex; align-items:center; justify-content:center; order:2;">
-      <span style="font-family:'Newsreader',serif; font-style:italic; font-size:18px; color:#1E2A44; text-align:center; padding:0 40px;">Photo — a partnership meeting with DSU/DSP</span>
-    </div>
-    <div style="order:1;">
-      <h2 style="font-family:'Newsreader',serif; font-weight:500; font-size:40px; color:#1E2A44; margin:0 0 28px; letter-spacing:-0.01em;">Our Partners</h2>
-      <p style="font-size:19px; line-height:1.8; color:#4E5B75; margin:0 0 24px;">Every EnableTech project begins with a conversation. We partner directly with individuals who have lived experience with disabilities, listening to their ideas, challenges, and goals throughout the design process. By building with our project partners—not just for them—we create technology that is practical, meaningful, and genuinely improves accessibility.</p>
-      <p style="font-size:19px; line-height:1.8; color:#4E5B75; margin:0;">In collaboration with UC Berkeley's Disabled Students Program (DSP), we connect with project partners to identify real accessibility needs and co-design meaningful solutions.</p>
-    </div>
+  <!-- OUR PARTNERS -->
+  <section style="max-width:900px; margin:0 auto; padding:0 96px 160px; text-align:center;">
+    <span style="font-family:'Work Sans',sans-serif; font-size:15px; font-weight:600; letter-spacing:0.12em; text-transform:uppercase; color:#2F5FE0;">Collaboration</span>
+    <h2 style="font-family:'Newsreader',serif; font-weight:500; font-size:40px; color:#1E2A44; margin:24px 0 28px; letter-spacing:-0.01em;">Our Partners</h2>
+    <p style="font-size:19px; line-height:1.8; color:#4E5B75; margin:0 0 24px;">Every EnableTech project begins with a conversation. We partner directly with individuals who have lived experience with disabilities, listening to their ideas, challenges, and goals throughout the design process.</p>
+    <p style="font-size:19px; line-height:1.8; color:#4E5B75; margin:0;">By building with our project partners — not just for them — we create technology that is practical, meaningful, and genuinely improves accessibility. In collaboration with UC Berkeley's Disabled Students Program (DSP), we connect with project partners to identify real accessibility needs and co-design meaningful solutions.</p>
   </section>
 
   </main>
 
   <!-- FOOTER -->
-  <footer style="background:#FBF6ED; border-top:1px solid rgba(30,42,68,0.08); padding:64px 0 0;">
-    <div style="max-width:1400px; margin:0 auto; padding:0 64px 56px; display:flex; flex-direction:column; gap:24px;">
+  <footer style="border-top:1px solid rgba(30,42,68,0.08); padding:64px 96px 56px;">
+    <div style="max-width:1400px; margin:0 auto; display:flex; flex-direction:column; gap:24px;">
       <p style="font-size:16px; line-height:1.8; color:#4E5B75; max-width:720px; margin:0;">Accessibility isn't just what we build — it's how we build, including this website. We've built this site with semantic HTML, keyboard navigation, visible focus states, descriptive alt text, sufficient color contrast, and support for reduced-motion preferences. If you encounter any barriers using this site, please let us know at enabletechberkeley@gmail.com — we want to fix them.</p>
       <p style="font-family:'Newsreader',serif; font-size:17px; color:#1E2A44; margin:0;">EnableTech · UC Berkeley</p>
     </div>
-    <img src="assets/footer-banner.png" alt="Illustrated banner of the EnableTech wordmark set in a landscape, with figures using a cane, wheelchair, guide dog, and walkers" style="width:100vw; position:relative; left:50%; margin-left:-50vw; display:block;">
+    <img src="assets/footer-banner.png" alt="Illustrated banner of the EnableTech wordmark set in a landscape, with figures using a cane, wheelchair, guide dog, and walkers" style="width:100vw; position:relative; left:50%; margin-left:-50vw; display:block; margin-top:56px;">
   </footer>
 
 </div>
