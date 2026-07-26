@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-  html { scroll-behavior: smooth; }
+  html { scroll-behavior: smooth; overflow-x: hidden; }
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
     *, *::before, *::after {
@@ -75,8 +75,17 @@
     <p style="font-size:20px; line-height:1.8; color:#4E5B75; margin:0;">EnableTech is open to students from every discipline — engineering, design, public health, business, and beyond. You don't need a technical background to contribute; you need curiosity and a willingness to build alongside people who will use what you make.</p>
   </section>
 
-  <section style="max-width:920px; margin:0 auto; padding:0 96px 180px;">
-    <div style="background:#1E2A44; border-radius:40px; padding:72px 64px; display:flex; flex-direction:column; gap:36px;">
+  <!-- DIVIDER: wave -->
+  <section style="width:100%; margin-top:20px; background:#8CA0C4; padding-top:64px;">
+    <svg viewBox="0 0 1440 160" preserveAspectRatio="none" aria-hidden="true" style="display:block; width:100%; height:140px;">
+      <path d="M0,60 C240,140 360,20 600,70 C840,120 960,20 1200,60 C1320,80 1380,70 1440,60 L1440,160 L0,160 Z" fill="#FBF6ED" opacity="0.22"></path>
+      <path d="M0,90 C240,20 420,140 660,90 C900,40 1020,130 1260,90 C1340,75 1400,85 1440,90 L1440,160 L0,160 Z" fill="#FBF6ED" opacity="0.4"></path>
+      <path d="M0,120 C260,60 440,150 700,110 C960,70 1080,140 1320,110 C1370,103 1410,108 1440,110 L1440,160 L0,160 Z" fill="#FBF6ED"></path>
+    </svg>
+  </section>
+
+  <section style="max-width:920px; margin:0 auto; padding:80px 96px 180px;">
+    <div style="background:linear-gradient(135deg, #24335A 0%, #1E2A44 60%); border-radius:40px; padding:72px 64px; display:flex; flex-direction:column; gap:36px;">
       <p style="font-family:'Newsreader',serif; font-weight:400; font-size:26px; line-height:1.6; color:#FBF6ED; margin:0;">Interested in joining EnableTech? Apply below.</p>
       <div style="display:flex; flex-direction:column; gap:20px; align-items:flex-start;">
         <span style="padding:18px 40px; background:rgba(251,246,237,0.15); color:#FBF6ED; border-radius:999px; font-size:15px; font-weight:600; letter-spacing:0.04em;">APPLICATIONS CLOSED: opens in September</span>
